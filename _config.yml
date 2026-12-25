@@ -9,3 +9,9 @@ collections:
   recipes:
     output: true
     permalink: /:title/
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
