@@ -5,3 +5,7 @@ url: "https://ryanlow.me"
 baseurl: "/mom-recipes"
 
 markdown: kramdown
+collections:
+  recipes:
+    output: true
+    permalink: /:title/
