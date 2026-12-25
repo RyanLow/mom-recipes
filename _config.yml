@@ -1,1 +1,7 @@
 title: "Mom Recipes"
+description: "Mom cooking recipes"
+
+url: "https://ryanlow.me"
+baseurl: "/mom-recipes"
+
+markdown: kramdown
