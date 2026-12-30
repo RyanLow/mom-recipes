@@ -1,19 +1,28 @@
 $font-color: #F4EEE0 !default;
 $font-size: 0.78em !default;
 $font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-$link-color: #9ac2f0 !default;
 $background-color: #393646 !default;
+$link-color: #9ac2f0 !default;
 
 body {
-    color: $font-color;
-    font-size: $font-size;
-    font-family: $font-family;
-    background-color: $background-color;
-    
-    padding: 40px;
+  color: $font-color;
+  font-size: $font-size;
+  font-family: $font-family;
+  background-color: $background-color;
+
+  padding: 40px;
 }
 
-a {
-    text-decoration: underline;
-    color: $link-color;
+a:not(h1 a) {
+  text-decoration: underline;
+  color: $link-color;
+}
+
+h1 a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1 a:hover {
+  text-decoration: underline;
 }

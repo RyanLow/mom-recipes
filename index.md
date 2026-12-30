@@ -2,8 +2,6 @@
 title: Mom Recipes
 ---
 
-# {{ page.title }}
-
 <ul>
   {% for recipe in site.recipes %}
     <li>

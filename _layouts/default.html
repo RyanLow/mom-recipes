@@ -6,6 +6,15 @@
     <link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}">
   </head>
   <body>
+    {% if page.url == '/' or page.url == '/index.html' %}
+      {% assign target_url = '/' %}
+    {% else %}
+      {% assign parts = page.url | split: '/' %}
+      {% assign parent_depth = parts.size | minus: 1 %}
+      {% capture parent_url %}{% for part in parts limit: parent_depth %}{{ part }}/{% endfor %}{% endcapture %}
+      {% assign target_url = parent_url | relative_url %}
+    {% endif %}
+    <h1><a href="{{ target_url }}">{{ page.title }}</a></h1>
     {{ content }}
   </body>
 </html>
