@@ -34,3 +34,13 @@ h1 a {
 h1 a:hover {
   text-decoration: underline;
 }
+
+.collection-nav {
+  display: flex;
+  align-items: center;
+  margin-top: 52px;
+
+  .align-right {
+    margin-left: auto;
+  }
+}
