@@ -1,5 +1,5 @@
 $font-color: #F4EEE0 !default;
-$font-size: 0.78em !default;
+$font-size: 1.1em !default;
 $font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 $background-color: #393646 !default;
 $link-color: #9ac2f0 !default;
@@ -10,7 +10,15 @@ body {
   font-family: $font-family;
   background-color: $background-color;
 
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+
   padding: 40px;
+}
+
+.container {
+  width: 900px;
 }
 
 a:not(h1 a) {
